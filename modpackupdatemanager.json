@@ -1,0 +1,11 @@
+{
+  "Versions": [
+    {
+      "Id": "1.0.0",
+      "Type": "release",
+      "Name": "First Release",
+      "Description": "Placeholder",
+      "Changelog": []
+    }
+  ]
+}
